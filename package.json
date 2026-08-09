@@ -6,7 +6,7 @@
   "dependencies": {
     "@mdx-js/mdx": "^0.15.4",
     "@mdx-js/tag": "^0.15.0",
-    "auth0-js": "^9.8.0",
+    "auth0-js": "^9.32.0",
     "axios": "^0.18.0",
     "babel-plugin-emotion": "^9.2.10",
     "client-oauth2": "^4.2.1",
